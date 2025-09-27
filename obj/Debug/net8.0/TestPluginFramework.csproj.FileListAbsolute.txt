@@ -1,0 +1,14 @@
+D:\TestPluginFramework\bin\Debug\net8.0\TestPluginFramework.exe
+D:\TestPluginFramework\bin\Debug\net8.0\TestPluginFramework.deps.json
+D:\TestPluginFramework\bin\Debug\net8.0\TestPluginFramework.runtimeconfig.json
+D:\TestPluginFramework\bin\Debug\net8.0\TestPluginFramework.dll
+D:\TestPluginFramework\bin\Debug\net8.0\TestPluginFramework.pdb
+D:\TestPluginFramework\obj\Debug\net8.0\TestPluginFramework.GeneratedMSBuildEditorConfig.editorconfig
+D:\TestPluginFramework\obj\Debug\net8.0\TestPluginFramework.AssemblyInfoInputs.cache
+D:\TestPluginFramework\obj\Debug\net8.0\TestPluginFramework.AssemblyInfo.cs
+D:\TestPluginFramework\obj\Debug\net8.0\TestPluginFramework.csproj.CoreCompileInputs.cache
+D:\TestPluginFramework\obj\Debug\net8.0\TestPluginFramework.dll
+D:\TestPluginFramework\obj\Debug\net8.0\refint\TestPluginFramework.dll
+D:\TestPluginFramework\obj\Debug\net8.0\TestPluginFramework.pdb
+D:\TestPluginFramework\obj\Debug\net8.0\TestPluginFramework.genruntimeconfig.cache
+D:\TestPluginFramework\obj\Debug\net8.0\ref\TestPluginFramework.dll
